@@ -1,0 +1,29 @@
+{
+  "slug": "shopee-profitguard-br-unit-level-margin-audi",
+  "name": "Shopee ProfitGuard BR: Unit-Level Margin Auditor",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Financial Reconciliation & Profitability Analytics",
+  "pitch_summary": "Automates real-time unit-level profitability by calculating the exact net margin after applying the 14% commission, 6% FSS (Frete Grátis) fee, and fixed item tax, while flagging SKUs that fall below the ROAS breakeven threshold.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_order_financials",
+    "calculate_net_margin_per_sku",
+    "reconcile_payout_variance"
+  ],
+  "sample_payload": {
+    "order_sn": "240512ABC12345",
+    "item_id": 987654321,
+    "sale_price_brl": 150.0,
+    "cost_of_goods_sold": 85.0,
+    "is_fss_enabled": true,
+    "ads_spend_allocation": 12.5,
+    "fixed_tax_per_item": 3.0
+  },
+  "scopes": [
+    "public_order_list",
+    "public_order_detail",
+    "public_product_list",
+    "public_product_detail"
+  ],
+  "payment_url": "https://buy.stripe.com/aFa8wRdAtf4Ce8A7k79N51d"
+}
